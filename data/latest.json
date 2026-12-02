@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-02 02:12",
+  "updated_at": "2026-12-03 07:34",
   "players": [
     {
       "id": 837227,
@@ -677,8 +677,8 @@
       "name_ja": "西田 陸羽",
       "name_en": "Rikuu Nishida",
       "position": "RF",
-      "team": "CWS",
-      "league": "AL",
+      "team": "COL",
+      "league": "NL",
       "hitting": {
         "season": {
           "age": 25,
@@ -1517,7 +1517,7 @@
       "name_ja": "鈴木 誠也",
       "name_en": "Seiya Suzuki",
       "position": "RF",
-      "team": "CHC",
+      "team": "SD",
       "league": "NL",
       "hitting": {
         "season": {
